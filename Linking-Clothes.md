@@ -1,4 +1,4 @@
-There are two steps to link clothes to an avatar using VRCFury: link the armature and link the blendshapes.
+There are two steps to link clothes to an avatar using VRCFury: link the armature and link the blendshapes (optional).
 
 # A. Linking the Armature
 
