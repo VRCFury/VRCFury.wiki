@@ -24,7 +24,7 @@ Linking the clothing armature "attaches" the clothes to your avatar's bones. Bew
 
 ![image](https://user-images.githubusercontent.com/117542830/230132433-c5303b3a-00d2-4fd3-9b13-4edf71d0681e.png)
 
-4. Find the Hips bone in your clothing's armature (the location and name of the hips bone varies from clothing to clothing), and drag it into the armature link `Root bone/object in the prop` box.
+4. Find the Hips bone in your clothing's armature (the location and name of the hips bone varies from clothing to clothing), and drag it into the armature link `Root bone/object in the prop` box. (Note, if the main clothing bone isn't the hips, you may need to adjust the dropdown to match!)
 
 ![image](https://user-images.githubusercontent.com/117542830/230132683-8d76bb60-4de3-4b24-bc05-fc53b145f98b.png)
 
