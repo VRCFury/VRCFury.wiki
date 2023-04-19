@@ -6,7 +6,7 @@
 
 There are several ways in VRCFury to create "toggle sets" -- multiple toggles that work together to control outfits, skins, materials, etc on your avatar.
 
-## Solution 1: Use multiple toggles with Exclusive Tags
+## Solution 1: Create multiple toggles with Exclusive Tags
 
 You could create a separate VRCFury Toggle for each outfit, giving them each a separate path in your menu. Then, in the `Options` section for each toggle, give enable `Exclusive Tags` and type the same string into each one. This will cause the outfits to turn each other off -- ensuring that only one will be active in your menu at a time.
 
