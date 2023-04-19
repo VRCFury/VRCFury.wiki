@@ -8,7 +8,7 @@ There are several ways in VRCFury to create "toggle sets" -- multiple toggles th
 
 ## Solution 1: Create multiple toggles with Exclusive Tags
 
-You could create a separate VRCFury Toggle for each outfit, giving them each a separate path in your menu. Then, in the `Options` section for each toggle, give enable `Exclusive Tags` and type the same string into each one. This will cause the outfits to turn each other off -- ensuring that only one will be active in your menu at a time.
+You could create a separate VRCFury Toggle for each outfit, giving them each a separate path in your menu. Then, in the `Options` section for each toggle, enable `Exclusive Tags` and type the same string into each one. This will cause the outfits to turn each other off -- ensuring that only one will be active in your menu at a time.
 
 The benefit to this solution is that each outfit can have its own descriptive name in your menu, making it more user-friendly.
 
