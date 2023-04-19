@@ -4,7 +4,7 @@ There are two steps to link clothes to an avatar using VRCFury: link the armatur
 
 Linking the clothing armature "attaches" the clothes to your avatar's bones. Beware that this can only work if the clothes are specifically designed for your avatar. The clothes should have their own armature with bone names matching the ones on your avatar.
 
-1. Drag the clothing prefab onto your avatar's root object. Usually this is part of the package provided from your avatar artist. The filename will vary, but usually it will be a .prefab or sometimes a .fbx file in the main folder provided for the clothing.
+1. Drag the clothing prefab onto your avatar's root object. Usually this is part of the package provided from your clothing artist. The filename will vary, but usually it will be a .prefab or sometimes a .fbx file in the main folder provided for the clothing.
 
 ![image](https://user-images.githubusercontent.com/117542830/230131953-9111baff-001c-4242-b681-130e49824e9f.png)
 
