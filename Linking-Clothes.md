@@ -30,7 +30,7 @@ Linking the clothing armature "attaches" the clothes to your avatar's bones. Bew
 
 ![image](https://user-images.githubusercontent.com/117542830/230132775-ecb27869-a61f-4f0f-82e3-7dcdc01d6b5b.png)
 
-5. You're done! The clothes should now be be properly attached to your avatar.
+5. You're done! The clothes should now be be properly attached to your avatar when you upload or go into play mode. In rare circumstances, some clothing may require changes in the Advanced Settings section of Armature Link. Join the VRCFury discord if you have questions.
 
 # B. Linking the blendshapes (optional)
 
