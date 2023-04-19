@@ -1,3 +1,5 @@
+### VRCFury Docs
+
 * Tutorials
   * [Linking Clothes](Linking-Clothes)
 * Components
