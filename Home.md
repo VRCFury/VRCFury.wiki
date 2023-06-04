@@ -1,1 +1,1 @@
-Welcome to the VRCFury wiki!
+Moved to [vrcfury.com](https://vrcfury.com/)
