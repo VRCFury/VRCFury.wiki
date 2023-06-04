@@ -1,0 +1,1 @@
+Moved to [vrcfury.com](https://vrcfury.com)
