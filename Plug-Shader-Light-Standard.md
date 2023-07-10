@@ -1,8 +1,8 @@
 This is the compatibility standard for shaders which deform meshes (plugs) toward a target (sockets).
 
-Sockets should contain one light at the target point, and (optionally) one light slightly in front to indicate socket direction:
-
 # Lights
+
+Each socket consists of two lights:
 
 ## Main Light
 * Positioned at entry point of socket
