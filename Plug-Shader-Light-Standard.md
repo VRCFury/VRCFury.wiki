@@ -7,7 +7,7 @@ Each socket consists of two lights:
 ## Main Light
 * Positioned at entry point of socket
 * Color RGB = (0,0,0,0)
-* Range: 0.41 for hole, 0.42 for ring (see notes below)
+* Range: 0.41 for hole, 0.42 for ring
 * Intensity: 1
 * Render Mode: Not Important
 
@@ -16,7 +16,7 @@ Each socket consists of two lights:
   * Minor variation in distance (for instance, when scaling) is acceptable.
   * Try to remain < 5cm in all circumstances to avoid conflicts with other nearby sockets.
 * Color RGBA = (0,0,0,0)
-* Range: 0.45 (see notes below)
+* Range: 0.45
 * Intensity: 1
 * Render Mode: Not Important
 
