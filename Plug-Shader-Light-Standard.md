@@ -46,7 +46,7 @@ Sockets should contain one light at the target point, and (optionally) one light
 * Supported by SPS. Unsupported by DPS, TPS.
 
 ## Legacy Alpha
-* Socket lights generated in old systems used alpha=1. If the light color is `0b11111111`, it should be interpreted as ZERO (0b00000000).
+* Socket lights generated in old systems used alpha=255. If the light color is `0b11111111`, it should be interpreted as ZERO (0b00000000).
 
 ## Alternate Ranges
 * For legacy reasons related to the original DPS shader, the range of some extremely old socket lights may have any multiple of 0.1 added or subtracted.
