@@ -25,11 +25,13 @@ Each socket consists of two lights:
 ## Modern Alt Channel
 * Main Light Range shall be 0.47 for hole, 0.48 for ring
 * Normal Light Range shall be 0.49
-* Both Main AND Normal Light Alpha shall represent the channel number.
+* Trailing 3 bits of BOTH Main AND Normal Light Alpha shall represent the channel number.
   * Example:
-  * Alt Channel 1 is represented as `0b00000000`
-  * Alt Channel 8 is represented as `0b00000111`
-* Supported by SPS, TPS. Unsupported  by DPS.
+  * Alt Channel 1 is represented as alpha `0b00000000`
+  * Alt Channel 8 is represented as alpha `0b00000111`
+  * Decoding the channel number in shader shall be accomplished with:
+    * `channel = int(alpha * 255) & 7 + 1`
+* Supported by SPS, TPS. Unsupported by DPS.
 
 ## Legacy Alt Channel
 * Main Light Range shall be 0.43 for hole, 0.44 for ring
