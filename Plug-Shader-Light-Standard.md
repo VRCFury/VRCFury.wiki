@@ -6,7 +6,7 @@ Each socket consists of two lights:
 
 ## Main Light
 * Positioned at entry point of socket
-* Color RGB = (0,0,0,0)
+* Color RGBA = (0,0,0,0)
 * Range: 0.41 for hole, 0.42 for ring
 * Intensity: 1
 * Render Mode: Not Important
