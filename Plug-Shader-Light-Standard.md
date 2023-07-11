@@ -51,9 +51,10 @@ Each socket consists of two lights:
 * Socket lights generated in old systems used alpha=255. If the light color ALPHA is `0b11111111`, it should be interpreted as ZERO (0b00000000).
 
 ## Alternate Ranges
-* For legacy reasons related to the original DPS shader, the range of some extremely old socket lights may have any multiple of 0.1 added or subtracted.
+* For legacy reasons related to the original DPS shader, the range of some extremely old socket lights may have any multiple of 0.1 subtracted.
 * This means 0.31 could represent a hole.
 * These legacy values should NEVER be used in newly generated lights. Changing the range does not help with conflicting lights!! Always use 0.4x!
+* Ranges > 0.5 are INVALID and should never be considered, even if supporting these legacy multiples.
 * Supported by DPS, SPS. Unsupported by TPS.
 
 # Examples
