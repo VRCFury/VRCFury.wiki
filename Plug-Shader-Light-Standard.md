@@ -43,7 +43,7 @@ Each socket consists of two lights:
 * Supported by SPS. Unsupported by DPS, TPS.
 
 ## Legacy Alpha
-* Socket lights generated in old systems used alpha=255. If the light color ALPHA is `0b11111111`, it should be interpreted as ZERO (0b00000000).
+* Socket lights generated in old systems used alpha=255. Because alpha has special meaning to new shaders, bit 8 (0bx0000000) is reserved to be ALWAYS ZERO. If this bit is found to be 1, it should be assumed that the light is legacy, and the alpha should be TREATED as if it was all zero (0b00000000).
 
 ## Alternate Ranges
 * For legacy reasons related to the original DPS shader, the range of some extremely old socket lights may have any multiple of 0.1 subtracted.
