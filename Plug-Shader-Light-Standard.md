@@ -95,13 +95,13 @@ Main ~ Range=0.458 Alpha=0b10010000
 Normal ~ Range=0.458 Alpha=0b10010000
 ```
 
-Weird legacy hole with legacy alpha on default channel:
+Weird legacy hole:
 ```
 Main ~ Range=0.11 Alpha=0b11111111
 Normal ~ Range=0.15 Alpha=0b11111111
 ```
 
-Weird legacy hole with legacy alpha on default channel:
+Weird legacy hole:
 ```
 Main ~ Range=0.41 Alpha=0b00000000
 Normal ~ Range=0.15 Alpha=0b00000000
