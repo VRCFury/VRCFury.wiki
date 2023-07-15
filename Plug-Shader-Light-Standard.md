@@ -20,27 +20,23 @@ Each socket consists of two lights:
 * Intensity: 1
 * Render Mode: Not Important
 
-# Alpha
+# Enhanced Sockets
 
-The alpha channel is divided into 8 bits:
-
-## Legacy Bits
-`0x**000000`
-These two bits must always be `1` followed by `0` when written.
-If the bits are not `1` followed by `0` when reading, the entire alpha channel should be treated as ALL ZEROS, and the socket type should be derived from the range (0.41, 0.42, or 0.45).
+If the first two bits of the alpha channel == 3 (0x01******), then the socket is "enhanced" and the following options are available.
+The following options should ONLY be parsed when the first two bits are 01.
 
 ## Socket type
 `0x00**0000`
-These two bits represent the socket type.
+These two bits represent the socket type. This trumps the type specified by the light range.
 `0 (0b00)` = hole
 `1 (0b01)` = ring
 `2 (0b02)` = normal
 
 ## Other Bits
 `0x0000****`
-All other bits are reserved and should be 0.
+All other alpha bits are reserved and should be 0.
 
-# Alternate Channels
+## Alternate Channels
 There are 17 alternate channels available which affect the light range. Plugs should only target sockets that are on their exact same channel.
 
 To convert from range to channel:
