@@ -36,6 +36,10 @@ These two bits represent the socket type.
 `1 (0b01)` = ring
 `2 (0b02)` = normal
 
+## Other Bits
+`0x0000****`
+All other bits are reserved and should be 0.
+
 # Alternate Channels
 There are 17 alternate channels available which affect the light range. Plugs should only target sockets that are on their exact same channel.
 
@@ -79,20 +83,26 @@ if (channel == 0) {
 
 # Examples
 
-Hole on default channel:
+Ring on default channel:
 ```
-Main ~ Range=0.41 Alpha=0b00000000
-Normal ~ Range = 0.45 Alpha=0b00000000
+Main ~ Range=0.41 Alpha=0b10010000
+Normal ~ Range=0.45 Alpha=0b10010000
 ```
 
 Ring on modern alt channel 4:
 ```
-Main ~ Range=0.48 Alpha=0b00000011
-Normal ~ Range = 0.49 Alpha=0b00000011
+Main ~ Range=0.458 Alpha=0b10010000
+Normal ~ Range=0.458 Alpha=0b10010000
 ```
 
-Legacy range hole with legacy alpha on default channel:
+Weird legacy hole with legacy alpha on default channel:
 ```
 Main ~ Range=0.11 Alpha=0b11111111
-Normal ~ Range = 0.15 Alpha=0b11111111
+Normal ~ Range=0.15 Alpha=0b11111111
+```
+
+Weird legacy hole with legacy alpha on default channel:
+```
+Main ~ Range=0.41 Alpha=0b00000000
+Normal ~ Range=0.15 Alpha=0b00000000
 ```
