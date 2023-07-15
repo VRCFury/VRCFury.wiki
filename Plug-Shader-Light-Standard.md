@@ -22,19 +22,19 @@ Each socket consists of two lights:
 
 # Enhanced Sockets
 
-If the first two bits of the alpha channel == 3 (0x01******), then the socket is "enhanced" and the following options are available.
+If the first two bits of the alpha channel == 3 (`0x01******`), then the socket is "enhanced" and the following options are available.
 The following options should ONLY be parsed when the first two bits are 01.
 
 ## Socket type
-`0x00**0000`
+`0x--**----`
 These two bits represent the socket type. This trumps the type specified by the light range.
 `0 (0b00)` = hole
 `1 (0b01)` = ring
 `2 (0b02)` = normal
 
 ## Other Bits
-`0x0000****`
-All other alpha bits are reserved and should be 0.
+`0x----****`
+The last 4 alpha bits are reserved and should be 0.
 
 ## Alternate Channels
 There are 17 alternate channels available which affect the light range. Plugs should only target sockets that are on their exact same channel.
