@@ -23,7 +23,7 @@ Each socket consists of two lights:
 # Enhanced Sockets
 
 If the first two bits of the alpha channel == 3 (`0x01??????`), then the socket is "enhanced" and the following options are available.
-The following options should ONLY be parsed when the first two bits are 01.
+The following options should ONLY be parsed when the first two bits are 01. The alpha bits should always match between the front and normal lights.
 
 ## Socket type
 `0x??**????`
