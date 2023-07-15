@@ -67,7 +67,8 @@ if (channel == 0) {
 
 ## Optional Main Light
 * The main light must never be left out, HOWEVER in the case that it is not found due to shader jank,
-  the normal light may optionally be used in place of the main light.
+  the normal light may optionally be used in place of the main light. This should only be used in the shader
+  if the socket is Enhanced, since then the socket type will be available.
 * Supported by SPS. Unsupported by DPS, TPS.
 
 ## Alternate Ranges
