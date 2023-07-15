@@ -27,7 +27,7 @@ The alpha channel is divided into 8 bits:
 ## Legacy Bits
 `0x**000000`
 These two bits must always be `1` followed by `0` when written.
-If the bits are not `1` followed by `0` when reading, the entire alpha channel should be treated as ALL ZEROS.
+If the bits are not `1` followed by `0` when reading, the entire alpha channel should be treated as ALL ZEROS, and the socket type should be derived from the range (0.41, 0.42, or 0.45).
 
 ## Socket type
 `0x00**0000`
