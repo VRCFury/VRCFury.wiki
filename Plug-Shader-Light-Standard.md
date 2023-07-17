@@ -22,7 +22,7 @@ Each socket consists of two lights:
 
 # Enhanced Sockets
 
-If the first two bits of the alpha channel == 3 (`0x01??????`) AND the range is `0.41 || 0.42 || 0.45 || ((0.451 < range && range < 0.485)`, then the socket is "enhanced" and the following options are available.
+If the first two bits of the alpha channel == 3 (`0x01??????`) AND the range is `0.41 || 0.42 || 0.45 || (0.451 < range && range < 0.485)`, then the socket is "enhanced" and the following options are available.
 The following options should ONLY be parsed when the first two bits are 01. The alpha bits should always match between the main and normal lights.
 
 ## Socket type
